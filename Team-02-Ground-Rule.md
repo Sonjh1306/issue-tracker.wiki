@@ -1,8 +1,8 @@
 ## 회의 규칙
 - 
 ​
-## 깃헙 규칙
--
+## 브랜치 전략
+<img width="503" alt="스크린샷 2021-06-07 오후 3 41 47" src="https://user-images.githubusercontent.com/73586326/120970866-f55ddd00-c7a6-11eb-83e0-ddff5304391e.png">
 
 ## 브랜치 작성규칙
 ```

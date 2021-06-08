@@ -9,11 +9,11 @@
 
 ## 회의록
 ### 전체 회의록
-[1주차 개발일지 2021.06.07 - 2021.06.11](https://github.com/Sonjh1306/issue-tracker/wiki/Team-02-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80(2021-06-07~2021-06-11))
+[1주차 개발일지 2021-06-07 ~ 2021-06-11](https://github.com/Sonjh1306/issue-tracker/wiki/Team-02-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80(2021-06-07~2021-06-11))
 
-[2주차 개발일지 2021.06.14 - 2021.06.18](https://github.com/Sonjh1306/issue-tracker/wiki/Team-02-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80(2021-06-14~2021-06-18))
+[2주차 개발일지 2021-06-14 ~ 2021-06-18](https://github.com/Sonjh1306/issue-tracker/wiki/Team-02-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80(2021-06-14~2021-06-18))
 
-[3주차 개발일지 2021.06.21 - 2021.06.25](https://github.com/Sonjh1306/issue-tracker/wiki/Team-02-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80(2021-06-21~2021-06-25))
+[3주차 개발일지 2021-06-21 ~ 2021-06-25](https://github.com/Sonjh1306/issue-tracker/wiki/Team-02-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80(2021-06-21~2021-06-25))
 
 ### 백엔드 회의록
 `week1`

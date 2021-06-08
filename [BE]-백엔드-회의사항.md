@@ -13,6 +13,8 @@
     - milestone
     - created_time
     - is_open
+    - writer
+    - assignee
      
 - lable 
     - id
@@ -41,6 +43,10 @@
     - password
     - oauth_resource
     - profile_image
+
+- emoji
+    - id
+    - name
 
 ## API
 

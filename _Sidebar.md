@@ -1,4 +1,4 @@
-## [HOME](https://github.com/Sonjh1306/issue-tracker)
+## [HOME](https://github.com/Sonjh1306/issue-tracker/wiki/Team-02-Ground-Rule)
 
 ## 참고
 [Team 02 Ground Rule](https://github.com/Sonjh1306/issue-tracker/wiki/Team-02-Ground-Rule)

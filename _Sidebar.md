@@ -5,7 +5,9 @@
 
 [DB Schema](https://github.com/Sonjh1306/issue-tracker/wiki/%5BBE%5D-DB-Schema)
 
-[BE 스토리](https://github.com/Sonjh1306/issue-tracker/wiki/%5BBE%5D-%EC%8A%A4%ED%86%A0%EB%A6%AC)
+[백엔드 스토리](https://github.com/Sonjh1306/issue-tracker/wiki/%5BBE%5D-%EC%8A%A4%ED%86%A0%EB%A6%AC)
+
+[백엔드 기술스택](https://github.com/Sonjh1306/issue-tracker/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D)
 
 ## 회의록
 ### 전체 회의록

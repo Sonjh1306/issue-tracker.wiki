@@ -1,7 +1,7 @@
 ## [HOME](https://github.com/Sonjh1306/issue-tracker/wiki)
 
 ## 참고
-[Team 02 Ground Rule](https://github.com/Sonjh1306/issue-tracker/wiki/Team-02-Ground-Rule)
+[Ground Rule](https://github.com/Sonjh1306/issue-tracker/wiki/Team-02-Ground-Rule)
 
 [DB Schema](https://github.com/Sonjh1306/issue-tracker/wiki/%5BBE%5D-DB-Schema)
 

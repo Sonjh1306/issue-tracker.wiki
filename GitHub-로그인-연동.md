@@ -1,9 +1,9 @@
 ### 1. GitHub 로그인 요청 (front)
-url : https://github.com/login/oauth/authorize?client_id=8f053229e25de08ed09d
+- url : https://github.com/login/oauth/authorize?client_id=8f053229e25de08ed09d
 
-_**client_id**_ for front ent = 8f053229e25de08ed09d
+- _**client_id**_ for front ent = 8f053229e25de08ed09d
 
-_**client_id**_ for iOS = 
+- _**client_id**_ for iOS = 
 
 ### 2. GitHub에서 인증 코드를 받습니다 (front)
 - GitHub에서 Authorization callback URL로 code를 보내줍니다. front에서 받습니다.
@@ -17,6 +17,7 @@ _**client_id**_ for iOS =
 - `http://13.125.35.62/api/login/github?code=0d954f2031362da252b1`
 
 ### 4. 인증 코드로 인증 서버에서 엑세스 토큰을 받습니다 (back)
+
 ### 5. 엑세스 토큰으로 리소스 서버에서 유저정보를 가져옵니다 (back)
 - 처음 접속이라면 자동 회원가입된 후, 기존 회원이라면 바로 다음 단계가 진행됩니다.
 ### 6. 유저정보를 바탕으로 JWT를 발행합니다 (back)
@@ -33,4 +34,4 @@ _**client_id**_ for iOS =
 ### 7. JWT를 요청 헤더에 담아서 보내주세요 (front)
 - `Authorization: Bearer {jwt}`
 - 서버에서는 매 요청시 헤더에 포함된 JWT를 파싱하여 유저를 알아낼 수 있습니다. 
-- 요청이 끝나면 유저정보는 사라집니다.
+- 1회 요청이 끝나면 유저정보는 사라집니다.

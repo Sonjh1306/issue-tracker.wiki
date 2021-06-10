@@ -1,9 +1,14 @@
+### 0. 머릿말
+- 프론트, iOS 에선 [1, 2, 3, 7]번 해주시면 됩니다.
+- 백엔드는 [4, 5, 6]번 하면 됩니다.
+- 프론트엔드 기준으로 먼저 작성되었습니다. 
+
 ### 1. GitHub 로그인 요청 (front)
 - url : https://github.com/login/oauth/authorize?client_id=8f053229e25de08ed09d
 
 - _**client_id**_ for front end = 8f053229e25de08ed09d
 
-- _**client_id**_ for iOS = 만들예정
+- _**client_id**_ for iOS = *******************
 
 ### 2. GitHub에서 인증 코드를 받습니다 (front)
 - GitHub에서 Authorization callback URL로 code를 보내줍니다. front에서 받습니다.

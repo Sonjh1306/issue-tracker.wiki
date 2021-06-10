@@ -1,9 +1,9 @@
 ### 1. GitHub 로그인 요청 (front)
 - url : https://github.com/login/oauth/authorize?client_id=8f053229e25de08ed09d
 
-- _**client_id**_ for front ent = 8f053229e25de08ed09d
+- _**client_id**_ for front end = 8f053229e25de08ed09d
 
-- _**client_id**_ for iOS = 
+- _**client_id**_ for iOS = 만들예정
 
 ### 2. GitHub에서 인증 코드를 받습니다 (front)
 - GitHub에서 Authorization callback URL로 code를 보내줍니다. front에서 받습니다.

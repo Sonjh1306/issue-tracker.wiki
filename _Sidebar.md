@@ -11,6 +11,8 @@
 
 [Mockup API](https://documenter.getpostman.com/view/15041629/TzY7dtZk#85346ab5-4cb6-4738-bb13-9e1a7fc2f963)
 
+[GitHub 로그인 연동](https://github.com/Sonjh1306/issue-tracker/wiki/GitHub-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EC%97%B0%EB%8F%99)
+
 ## 회의록
 ### 전체 회의록
 [1주차 개발일지 2021-06-07 ~ 2021-06-11](https://github.com/Sonjh1306/issue-tracker/wiki/Team-02-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80(2021-06-07~2021-06-11))

@@ -18,7 +18,9 @@
 <img width="531" alt="callback" src="https://user-images.githubusercontent.com/46085281/121520864-62cf6f00-ca2e-11eb-8df1-86dc0bc23ee6.png">
 
 ### 3. 인증 코드를 배포중인 백엔드 API로 보내주세요 (front)
-- `/api/login/github` url로 인증 코드를 쿼리스트링으로 보내주세요.
+- `/api/login/github/web` for 프론트
+- `/api/login/github/ios` for iOS
+- 위 url로 인증 코드를 쿼리스트링으로 보내주세요. 
 - `http://13.125.35.62/api/login/github/web?code=0d954f2031362da252b1`
 
 ### 4. 인증 코드로 인증 서버에서 엑세스 토큰을 받습니다 (back)

@@ -36,7 +36,8 @@
     "data": {
         "jwt": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJzaGlvbiIsImlkIjoyLCJleHAiOjE2MjMzMzcyMDB9.675wH1zHq5wtLQ73QRLMEedKC58WgJ2u3gmAvZnJsBA",
         "token_type": "bearer"
-    }
+    },
+    "error": null
 }
 ```
 ### 7. JWT를 요청 헤더에 담아서 보내주세요 (front, ios)

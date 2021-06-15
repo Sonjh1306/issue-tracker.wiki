@@ -28,4 +28,4 @@
 
 `week2`
 
-[6월 14일](https://github.com/Sonjh1306/issue-tracker/wiki/6%EC%9B%94-14%EC%9D%BC-%EB%B0%B1%EC%97%94%EB%93%9C-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+[6월 14일](https://github.com/Sonjh1306/issue-tracker/wiki/6%EC%9B%94-14%EC%9D%BC-%EB%B0%B1%EC%97%94%EB%93%9C-%ED%9A%8C%EC%9D%98%EB%A1%9D) | [6월 15일](https://github.com/Sonjh1306/issue-tracker/wiki/6%EC%9B%94-15%EC%9D%BC-%EB%B0%B1%EC%97%94%EB%93%9C-%ED%9A%8C%EC%9D%98%EB%A1%9D)

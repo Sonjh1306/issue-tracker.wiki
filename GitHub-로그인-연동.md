@@ -34,8 +34,7 @@
 ```
 {
     "data": {
-        "jwt": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJzaGlvbiIsImlkIjoyLCJleHAiOjE2MjMzMzcyMDB9.675wH1zHq5wtLQ73QRLMEedKC58WgJ2u3gmAvZnJsBA",
-        "token_type": "bearer"
+        "jwt": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJzaGlvbiIsImlkIjoyLCJleHAiOjE2MjMzMzcyMDB9.675wH1zHq5wtLQ73QRLMEedKC58WgJ2u3gmAvZnJsBA"
     },
     "error": null
 }

@@ -1,1 +1,1 @@
-![issue-tracker](https://user-images.githubusercontent.com/46085281/121152206-f6af0880-c87f-11eb-95a6-1022e6250f8a.png)
+![issue-tracker](https://user-images.githubusercontent.com/46085281/122386485-e5b17600-cfa8-11eb-8469-0f46b21ffd0a.png)

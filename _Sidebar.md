@@ -9,7 +9,7 @@
 
 [백엔드 기술스택](https://github.com/Sonjh1306/issue-tracker/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D)
 
-[Mockup API](https://documenter.getpostman.com/view/15041629/TzeTH8ju)
+[Mockup API](https://documenter.getpostman.com/view/15041629/TzeWHTpw)
 
 [GitHub 로그인 연동](https://github.com/Sonjh1306/issue-tracker/wiki/GitHub-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EC%97%B0%EB%8F%99)
 

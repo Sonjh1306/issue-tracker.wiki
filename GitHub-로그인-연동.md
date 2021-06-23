@@ -21,8 +21,8 @@
 - `/api/login/github/web` for 프론트
 - `/api/login/github/ios` for iOS
 - 위 url로 인증 코드를 쿼리스트링으로 보내주세요. 
-- 예시1 front) `http://13.125.35.62/api/login/github/web?code=0d954f2031362da252b1`
-- 예시2 iOS) `http://13.125.35.62/api/login/github/ios?code=0d954f2031362da252b1`
+- 예시1 front) `http://52.78.35.48/api/login/github/web?code=0d954f2031362da252b1`
+- 예시2 iOS) `http://52.78.35.48/api/login/github/ios?code=0d954f2031362da252b1`
 
 ### 4. 인증 코드로 인증 서버에서 엑세스 토큰을 받습니다 (back)
 

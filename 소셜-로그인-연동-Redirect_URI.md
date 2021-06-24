@@ -1,6 +1,6 @@
 ## 프롤로그
 1. iOS와의 연동은 더 학습해보고 하루 속히 진행하겠습니다...🥲
-2. 프론트엔드 배포시 로그인 화면 요청 URI 및 Redirect_URI가 변동될 수 있습니다. (http://localhost:3000 -> http://52.78.35.48)
+2. 프론트엔드 배포시 로그인 화면 요청 URI 및 Redirect_URI가 변동될 수 있습니다. (http://localhost:3000 -> http://54.180.163.2)
 
 ## GitHub
 
@@ -13,8 +13,8 @@
 - iOS : issueTracker://login
 
 #### 로그인 요청 (JWT 발급)
-- WEB : http://52.78.35.48/api/login/github/web?code={code}
-- iOS : http://52.78.35.48/api/login/github/ios?code={code}
+- WEB : http://54.180.163.2/api/login/github/web?code={code}
+- iOS : http://54.180.163.2/api/login/github/ios?code={code}
 
 ## Google
 
@@ -27,7 +27,7 @@
 - iOS : 
 
 #### 로그인 요청(JWT 발급)
-- WEB : http://52.78.35.48/api/login/google?code={code}
+- WEB : http://54.180.163.2/api/login/google?code={code}
 - iOS : 
 
 ## Kakao
@@ -40,7 +40,7 @@
 - iOS : 
 
 #### 로그인 요청(JWT 발급)
-- WEB : http://52.78.35.48/api/login/kakao?code={code}
+- WEB : http://54.180.163.2/api/login/kakao?code={code}
 - iOS : 
 
 ## Naver
@@ -53,5 +53,5 @@
 - iOS : 
 
 #### 로그인 요청(JWT 발급)
-- WEB : http://52.78.35.48/api/login/naver?code={code}
+- WEB : http://54.180.163.2/api/login/naver?code={code}
 - iOS : 

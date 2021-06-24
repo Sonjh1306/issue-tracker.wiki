@@ -15,6 +15,8 @@
 
 [CORS에 대해서 알아보자](https://developer.mozilla.org/ko/docs/Web/HTTP/CORS)
 
+[소셜 로그인 연동 Redirect_uri](https://github.com/Sonjh1306/issue-tracker/wiki/%EC%86%8C%EC%85%9C-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EC%97%B0%EB%8F%99-Redirect_uri)
+
 ## 회의록
 ### 전체 회의록
 [1주차 개발일지 2021-06-07 ~ 2021-06-11](https://github.com/Sonjh1306/issue-tracker/wiki/Team-02-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80(2021-06-07~2021-06-11))

@@ -13,7 +13,7 @@
 ### 2. GitHub에서 인증 코드를 받습니다 (front, ios)
 - GitHub에서 Authorization callback URL로 code를 보내줍니다. front에서 받습니다.
 - 예시) `http://localhost:3000/login/github?code=0d954f2031362da252b1`
-- 프론트 로컬 기준이며 프론트도 함께 배포된다면 `http://localhost:3000 -> http://13.125.35.62` 로 변경됩니다.
+- 프론트 로컬 기준이며 프론트도 함께 배포된다면 `http://localhost:3000 -> http://54.180.163.2` 로 변경됩니다.
 
 <img width="531" alt="callback" src="https://user-images.githubusercontent.com/46085281/121520864-62cf6f00-ca2e-11eb-8df1-86dc0bc23ee6.png">
 
@@ -21,8 +21,8 @@
 - `/api/login/github/web` for 프론트
 - `/api/login/github/ios` for iOS
 - 위 url로 인증 코드를 쿼리스트링으로 보내주세요. 
-- 예시1 front) `http://52.78.35.48/api/login/github/web?code=0d954f2031362da252b1`
-- 예시2 iOS) `http://52.78.35.48/api/login/github/ios?code=0d954f2031362da252b1`
+- 예시1 front) `http://54.180.163.2/api/login/github/web?code=0d954f2031362da252b1`
+- 예시2 iOS) `http://54.180.163.2/api/login/github/ios?code=0d954f2031362da252b1`
 
 ### 4. 인증 코드로 인증 서버에서 엑세스 토큰을 받습니다 (back)
 

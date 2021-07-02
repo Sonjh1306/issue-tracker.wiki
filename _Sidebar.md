@@ -42,4 +42,4 @@
 
 `week4`
 
-[7월 2일]
+[7월 2일](https://github.com/Sonjh1306/issue-tracker/wiki/7%EC%9B%94-2%EC%9D%BC-%EB%B0%B1%EC%97%94%EB%93%9C-%ED%9A%8C%EC%9D%98%EB%A1%9D)

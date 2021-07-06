@@ -40,6 +40,7 @@
 
 [6월 21일](https://github.com/Sonjh1306/issue-tracker/wiki/6%EC%9B%94-21%EC%9D%BC-%EB%B0%B1%EC%97%94%EB%93%9C-%ED%9A%8C%EC%9D%98%EB%A1%9D) | [6월 22일](https://github.com/Sonjh1306/issue-tracker/wiki/6%EC%9B%94-22%EC%9D%BC-%EB%B0%B1%EC%97%94%EB%93%9C-%ED%9A%8C%EC%9D%98%EB%A1%9D) | [6월 23일](https://github.com/Sonjh1306/issue-tracker/wiki/6%EC%9B%94-23%EC%9D%BC-%EB%B0%B1%EC%97%94%EB%93%9C-%ED%9A%8C%EC%9D%98%EB%A1%9D) | [6월 24일](https://github.com/Sonjh1306/issue-tracker/wiki/6%EC%9B%94-24%EC%9D%BC-%EB%B0%B1%EC%97%94%EB%93%9C-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
+`Never ending...⭐️`
 
-[7월 2일](https://github.com/Sonjh1306/issue-tracker/wiki/7%EC%9B%94-2%EC%9D%BC-%EB%B0%B1%EC%97%94%EB%93%9C-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-[7월 6일](`week4`)
+[7월 2일](https://github.com/Sonjh1306/issue-tracker/wiki/7%EC%9B%94-2%EC%9D%BC-%EB%B0%B1%EC%97%94%EB%93%9C-%ED%9A%8C%EC%9D%98%EB%A1%9D)  |
+[7월 6일](https://github.com/Sonjh1306/issue-tracker/wiki/7%EC%9B%94-6%EC%9D%BC-%EB%B0%B1%EC%97%94%EB%93%9C-%ED%9A%8C%EC%9D%98%EB%A1%9D)

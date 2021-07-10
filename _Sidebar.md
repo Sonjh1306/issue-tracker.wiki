@@ -17,7 +17,7 @@
 
 [소셜 로그인 연동 Redirect_URI](https://github.com/Sonjh1306/issue-tracker/wiki/%EC%86%8C%EC%85%9C-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EC%97%B0%EB%8F%99-Redirect_URI)
 
-[이슈관리 서비스 API](http://3.37.234.113/swagger-ui.html#/)
+[이슈관리 서비스 API](http://ec2-3-37-234-113.ap-northeast-2.compute.amazonaws.com/swagger-ui.html#/)
 
 ## 회의록
 ### 전체 회의록

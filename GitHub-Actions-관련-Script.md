@@ -57,3 +57,24 @@ jobs:
       - name: Code Deploy
         run: aws deploy create-deployment --application-name $APPLICATION_NAME --deployment-config-name CodeDeployDefault.OneAtATime --deployment-group-name dev --s3-location bucket=$S3_BUCKET_NAME,bundleType=zip,key=$PROJECT_NAME/$GITHUB_SHA.zip
 ```
+
+#### appspec.yml
+```
+version: 0.0
+os: linux
+
+files:
+  - source: /
+    destination: /home/ubuntu/issue-tracker
+
+permissions:
+  - object: /home/ubuntu/issue-tracker
+    owner: ubuntu
+    group: ubuntu
+    mode: 755
+hooks:
+  AfterInstall:
+    - location: deploy.sh
+      timeout: 180
+      runas: root
+```

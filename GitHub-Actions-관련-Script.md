@@ -2,7 +2,7 @@
 
 ### GitHub Actions Script
 #### deploy.yml
-```
+```yml
 name: Deploy Spring boot to Amazon EC2
 
 env:

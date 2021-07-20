@@ -13,6 +13,8 @@
 
 [서버 배포 자동화]()
 
+[AWS Server Structure] (https://github.com/Sonjh1306/issue-tracker/wiki/AWS-Server-Structure)
+
 ### 공통
 
 [Mockup API](https://documenter.getpostman.com/view/15041629/TzeWHTpw)

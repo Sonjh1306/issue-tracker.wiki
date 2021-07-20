@@ -1,6 +1,12 @@
 ## 프롤로그
-1. iOS와의 연동은 더 학습해보고 하루 속히 진행하겠습니다...🥲
-2. 프론트엔드 배포시 로그인 화면 요청 URI 및 Redirect_URI가 변동됩니다. (http://localhost:3000 -> http://www.sionn.net)
+1. [iOS] GitHub을 제외한 Google, Naver, Kakao 로그인할 때 `http://www.sionn.net/api/login/{{social login}}/ios`로 아래의 JSON 데이터 보내주시면 회원가입처리(첫 접속만)후 JWT를 발행해드립니다.
+```json
+{
+    "username": "BMO5",
+    "email": "bmo5@gmail.com",
+    "profile_image": "http://profile.url"
+}
+```
 
 ## GitHub
 
@@ -20,15 +26,13 @@
 
 #### 로그인 화면 요청
 - WEB : https://accounts.google.com/o/oauth2/v2/auth?client_id=195028719127-a5r87r9182sidvd6vjs9akod785k5t94.apps.googleusercontent.com&redirect_uri=http://www.sionn.net/login/google&response_type=code&scope=https://www.googleapis.com/auth/userinfo.email+https://www.googleapis.com/auth/userinfo.profile&flowName=GeneralOAuthFlow
-- iOS : 
 
 #### Redirect_URI
 - WEB : http://www.sionn.net/login/google
-- iOS : 
 
 #### 로그인 요청(JWT 발급)
 - WEB : http://www.sionn.net/api/login/google?code={code}
-- iOS : 
+- iOS : http://www.sionn.net/api/login/google/ios
 
 ## Kakao
 
@@ -37,11 +41,10 @@
 
 #### Redirect_URI
 - WEB : http://www.sionn.net/login/kakao
-- iOS : 
 
 #### 로그인 요청(JWT 발급)
 - WEB : http://www.sionn.net/api/login/kakao?code={code}
-- iOS : 
+- iOS : http://www.sionn.net/api/login/kakao/ios
 
 ## Naver
 
@@ -50,8 +53,7 @@
 
 #### Redirect_URI
 - WEB : http://www.sionn.net/login/naver
-- iOS : 
 
 #### 로그인 요청(JWT 발급)
 - WEB : http://www.sionn.net/api/login/naver?code={code}
-- iOS : 
+- iOS : http://www.sionn.net/api/login/naver/ios

@@ -59,7 +59,7 @@ jobs:
 ```
 
 #### appspec.yml
-```
+```yml
 version: 0.0
 os: linux
 
@@ -79,8 +79,8 @@ hooks:
       runas: root
 ```
 ### 배포스크립트
-#### deploy.yml
-```
+#### deploy.sh
+```sh
 #!/usr/bin/env bash
 
 REPOSITORY=/home/ubuntu/issue-tracker
